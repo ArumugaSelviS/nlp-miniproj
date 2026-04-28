@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>சுருக்கம் - தமிழ் இலக்கணம்</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <div class="header">
+        <div class="header-content">
+            <div>
+                <h1>📄 சுருக்கம்</h1>
+                <p>உங்கள் தமிழ் உரையை துரிதமாக சுருக்கவும்</p>
+            </div>
+            <div class="user-profile-section">
+                <img id="userAvatar" src="" alt="User Avatar" class="user-avatar">
+                <div class="profile-info">
+                    <p id="profileName" class="profile-name">பயனர்</p>
+                    <p id="profileEmail" class="profile-email">email@example.com</p>
+                </div>
+                <div class="profile-actions" id="profileActions">
+                    <a href="profile.html" class="btn-outline btn-small">👤 ப்ரோபைல்</a>
+                    <button class="btn-outline btn-small logout-btn">🚪 வெளியேறு</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-area">
+        <div class="top-summary">
+            <div class="user-card">
+                <h4>வரவேற்பு!</h4>
+                <p id="userName">பயனர்</p>
+            </div>
+            <div class="features-card">
+                <h4>சிறப்புகள்</h4>
+                <ul>
+                    <li>உரை சுருக்கம்</li>
+                    <li>அடிக்கடி உபயோகப்படும் இடைமுகம்</li>
+                    <li>தெளிவு + முழுமை</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="keyboard-section" id="keyboardSection" style="display: none;">
+            <div class="keyboard-tabs">
+                <button class="k-tab active">உயிர்</button>
+                <button class="k-tab">மெய்</button>
+                <button class="k-tab">உயிர்மெய்</button>
+                <button class="k-tab">எண்கள்</button>
+            </div>
+            <div id="keyboard"></div>
+        </div>
+
+        <div class="input-section">
+            <textarea id="textInput" placeholder="இங்கே உங்கள் நீளமான உரையை பதியவும்..."></textarea>
+            
+            <div class="summary-controls" style="margin-top: 20px; background: rgba(255,255,255,0.5); padding: 15px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.3);">
+                <label for="compressionSlider" style="display: block; margin-bottom: 10px; font-weight: 600; color: #4a5568;">
+                    📏 சுருக்க அளவு: <span id="compressionValue">40</span>%
+                </label>
+                <input type="range" id="compressionSlider" min="10" max="90" value="40" step="5" style="width: 100%; accent-color: #667eea; cursor: pointer;">
+                <div style="display: flex; justify-content: space-between; font-size: 12px; color: #718096; margin-top: 5px;">
+                    <span>மிகச் சுருக்கமாக</span>
+                    <span>விரிவாக</span>
+                </div>
+            </div>
+
+            <div class="input-actions" style="margin-top: 20px;">
+                <input type="file" id="fileInput" accept=".txt" style="display: none;">
+                <button id="fileUploadBtn" class="btn-outline">📁 கோப்பு பதிவேற்று</button>
+                <a href="grammar.html" class="btn-outline">✔ இலக்கணம்</a>
+            </div>
+        </div>
+        <div class="stats">
+            <div class="stat-widget">
+                <span class="stat-label">சொற்கள்</span>
+                <span class="stat-value" id="wordCount">0</span>
+            </div>
+            <div class="stat-widget">
+                <span class="stat-label">எழுத்துக்கள்</span>
+                <span class="stat-value" id="charCount">0</span>
+            </div>
+        </div>
+
+        <div class="button-row">
+            <button id="toggleKeyboard" class="btn-primary">⌨️ விசைப்பலகை</button>
+            <button id="clearText" class="btn-secondary">🗑️ அழி</button>
+            <button id="summarizeBtn" class="btn-primary">சுருக்கம்</button>
+        </div>
+
+        <div class="output-card">
+            <h3>சுருக்கம் முடிவுகள்</h3>
+            <div id="summaryStats" style="margin-bottom: 10px; font-size: 14px; color: #666; display: none;">
+                <p id="sentenceCount"></p>
+                <p id="summaryMethod"></p>
+            </div>
+            <div id="outputText" style="background-color: #f9f9f9; padding: 20px; border-radius: 15px; min-height: 100px; line-height: 1.8; color: #333;">உரை உள்ளிடப்பட்டதும் சுருக்கம் காண்பிக்கப்படும்</div>
+        </div>
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="home.html" class="btn-outline">முகப்புக்குச் செல்</a>
+        </div>
+    </div>
+</div>
+
+<script src="js/keyboard.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

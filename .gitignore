@@ -1,0 +1,31 @@
+# Ignore Python virtual environments
+venv/
+env/
+.venv
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Flask
+instance/
+.webassets-cache
+
+# Ignore logs
+*.log
+
+# Ignore Stanza models (they're large, download on first run)
+stanza_resources/

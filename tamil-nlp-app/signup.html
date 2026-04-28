@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>பதிவு - தமிழ் இலக்கணம்</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="auth-body">
+
+<div class="auth-container">
+
+<div class="logo">📘</div>
+
+<h1>புதிய கணக்கு</h1>
+<p class="subtitle">தமிழ் இலக்கணத்துடன் இணையவும்</p>
+
+<form id="signupForm">
+    <input type="text" id="name" placeholder="பெயர்" required>
+    <input type="email" id="email" placeholder="மின்னஞ்சல் முகவரி" required>
+    <input type="password" id="password" placeholder="கடவுச்சொல்" required>
+    <input type="password" id="confirmPassword" placeholder="கடவுச்சொல்லை உறுதிப்படுத்து" required>
+
+    <button type="submit" class="main-btn">பதிவு செய்</button>
+</form>
+
+<p class="link" onclick="goLogin()">ஏற்கனவே கணக்கு உள்ளதா? உள்நுழை</p>
+
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

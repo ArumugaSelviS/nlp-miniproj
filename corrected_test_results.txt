@@ -1,0 +1,17 @@
+✓ Input: 'मरम्' + NeutPlural
+  Expected: 'मरङ्कल्'
+  Got:      'मरङ्कल्'
+  SUCCESS!
+
+✓ Input: 'பூ' + NeutPlural
+  Expected: 'பூक्कल्'
+  Got:      'பூक्कल्'
+  SUCCESS!
+
+✓ Input: 'குறிப्பு' + NeutPlural
+  Expected: 'குறிப्புक्कल्'
+  Got:      'குறிப्புक्कल्'
+  SUCCESS!
+
+================================================================================
+✓ ALL TESTS PASSED!

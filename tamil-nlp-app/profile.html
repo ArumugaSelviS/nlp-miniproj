@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ப்ரோபைல் - தமிழ் இலக்கணம்</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <div class="header">
+        <div class="header-content">
+            <div>
+                <h1>👤 ப்ரோபைல்</h1>
+                <p>உங்கள் கணக்கு விவரங்களை நிர்வகிக்கவும்</p>
+            </div>
+            <div class="user-profile-section">
+                <img id="userAvatar" src="" alt="User Avatar" class="user-avatar">
+                <div class="profile-info">
+                    <p id="profileName" class="profile-name">பயனர்</p>
+                    <p id="profileEmail" class="profile-email">email@example.com</p>
+                </div>
+                <div class="profile-actions" id="profileActions">
+                    <a href="grammar.html" class="btn-outline btn-small">✔ இலக்கணம்</a>
+                    <button class="btn-outline btn-small logout-btn">🚪 வெளியேறு</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-area">
+        <div class="user-card">
+            <h4>உங்கள் ப்ரோபைல்</h4>
+            <div class="profile-display">
+                <div class="profile-field">
+                    <label>பெயர்:</label>
+                    <span id="displayName">பயனர்</span>
+                </div>
+                <div class="profile-field">
+                    <label>மின்னஞ்சல்:</label>
+                    <span id="displayEmail">email@example.com</span>
+                </div>
+            </div>
+            <div class="profile-actions-center">
+                <button class="btn-primary logout-btn">🚪 வெளியேறு</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

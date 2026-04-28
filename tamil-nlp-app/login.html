@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>உள்நுழை - தமிழ் இலக்கணம்</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-container">
+
+        <div class="logo">📘</div>
+
+        <h1>தமிழ் இலக்கணம்</h1>
+        <p class="subtitle">உங்கள் கணக்கில் உள்நுழையவும்</p>
+
+        <button class="google-btn">
+            <span>🔵</span>
+            Google மூலம் உள்நுழை
+        </button>
+
+        <div class="divider">அல்லது</div>
+
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="மின்னஞ்சல் முகவரி" required>
+            <input type="password" id="password" placeholder="கடவுச்சொல்" required>
+
+            <button type="submit" class="main-btn">உள்நுழை</button>
+        </form>
+
+        <p class="link" onclick="goSignup()">கணக்கு இல்லையா? பதிவு செய்யவும்</p>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

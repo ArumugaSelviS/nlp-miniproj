@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>முகப்பு - தமிழ் மொழியியல்</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .home-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .profile-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .profile-avatar {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: white;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        .profile-info h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            color: #1a202c;
+        }
+        .profile-info p {
+            margin: 5px 0 0 0;
+            color: #64748b;
+        }
+        .features-list {
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .features-list h3 {
+            margin-bottom: 20px;
+            color: #4a5568;
+            font-size: 1.2rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            padding: 10px;
+            transition: all 0.3s ease;
+        }
+        .feature-item:hover {
+            background: rgba(102, 126, 234, 0.05);
+            border-radius: 15px;
+            transform: translateX(10px);
+        }
+        .feature-icon {
+            font-size: 20px;
+            color: #667eea;
+        }
+        .action-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .action-btn {
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-decoration: none;
+            color: white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .action-btn i {
+            font-size: 3rem;
+        }
+        .btn-surukam {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+        .btn-saripar {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+        }
+        .action-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+        .logout-link {
+            text-align: center;
+            margin-top: 20px;
+            color: rgba(255, 255, 255, 0.8);
+            cursor: pointer;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <div class="home-grid">
+            <!-- Profile Section -->
+            <div class="profile-section" id="profileArea">
+                <div class="profile-avatar">👤</div>
+                <div class="profile-info">
+                    <h2 id="userName">பயனர் பெயர்</h2>
+                    <p id="userEmail">user@example.com</p>
+                </div>
+                <div style="margin-left: auto;">
+                    <a href="profile.html" class="btn-outline" style="padding: 8px 15px; font-size: 14px;">ப்ரோபைல்</a>
+                </div>
+            </div>
+
+            <!-- Features List -->
+            <div class="features-list">
+                <h3>செயலியின் சிறப்பம்சங்கள்</h3>
+                <div class="feature-item">
+                    <span class="feature-icon">✨</span>
+                    <div>
+                        <strong>துல்லியமான இலக்கண சரிபார்ப்பு:</strong>
+                        சந்தி விதிகள் மற்றும் எழுவாய்-பயனிலை ஒப்பந்தம் உட்பட பல விதிகளைச் சரிபார்க்கிறது.
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">📝</span>
+                    <div>
+                        <strong>உரைச் சுருக்கம்:</strong>
+                        நீண்ட கட்டுரைகளைத் தேவையான அளவில் சுருக்கி முக்கியத் தகவல்களைத் தருகிறது.
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🔍</span>
+                    <div>
+                        <strong>மயங்கொலி திருத்தம்:</strong>
+                        லி, லி, ழி போன்ற மயங்கொலிப் பிழைகளைக் கண்டறிந்து திருத்துகிறது.
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🚀</span>
+                    <div>
+                        <strong>வேகமான செயல்பாடு:</strong>
+                        நவீன AI தொழில்நுட்பம் மூலம் நொடிகளில் முடிவுகளைத் தருகிறது.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <a href="summary.html" class="action-btn btn-surukam">
+                    <span>📄</span>
+                    சுருக்கம்
+                </a>
+                <a href="grammar.html" class="action-btn btn-saripar">
+                    <span>✔</span>
+                    சரிபார்
+                </a>
+            </div>
+
+            <div class="logout-link" onclick="logout()">வெளியேறு</div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const user = JSON.parse(localStorage.getItem("currentUser"));
+            if (user) {
+                document.getElementById('userName').textContent = user.name;
+                document.getElementById('userEmail').textContent = user.email;
+            } else {
+                window.location.href = "login.html";
+            }
+        });
+
+        function logout() {
+            localStorage.removeItem("loggedIn");
+            localStorage.removeItem("currentUser");
+            window.location.href = "login.html";
+        }
+    </script>
+</body>
+</html>
